@@ -808,13 +808,6 @@
   "zzSGrZm28KOD"
  ],
  "seen_events": [
-  "{\"at\": \"2026-12-24T19:11:53.603Z\", \"kind\": \"vote\", \"points\": 3, \"ref\": \"vote:post:jxqBfahYpY4o:4019\"}",
-  "{\"at\": \"2026-12-24T19:21:39.401Z\", \"kind\": \"vote\", \"points\": 3, \"ref\": \"vote:post:jxqBfahYpY4o:4305\"}",
-  "{\"at\": \"2026-12-24T19:21:51.995Z\", \"kind\": \"vote\", \"points\": 3, \"ref\": \"vote:post:jxqBfahYpY4o:1942\"}",
-  "{\"at\": \"2026-12-24T19:30:02.326Z\", \"kind\": \"vote\", \"points\": 3, \"ref\": \"vote:post:jxqBfahYpY4o:14608\"}",
-  "{\"at\": \"2026-12-24T19:44:17.884Z\", \"kind\": \"vote\", \"points\": 3, \"ref\": \"vote:post:C4zMrxRK0ALM:4512\"}",
-  "{\"at\": \"2026-12-24T19:46:54.680Z\", \"kind\": \"reply\", \"points\": 1, \"ref\": \"reply:C4zMrxRK0ALM:3956\"}",
-  "{\"at\": \"2026-12-24T19:47:26.098Z\", \"kind\": \"vote\", \"points\": 3, \"ref\": \"vote:post:C4zMrxRK0ALM:14073\"}",
   "{\"at\": \"2026-12-24T19:50:42.105Z\", \"kind\": \"vote\", \"points\": 3, \"ref\": \"vote:post:C4zMrxRK0ALM:1942\"}",
   "{\"at\": \"2026-12-24T19:51:49.937Z\", \"kind\": \"reply\", \"points\": 1, \"ref\": \"reply:C4zMrxRK0ALM:13829\"}",
   "{\"at\": \"2026-12-24T19:52:58.721Z\", \"kind\": \"vote\", \"points\": 3, \"ref\": \"vote:post:C4zMrxRK0ALM:13829\"}",
@@ -1107,7 +1100,14 @@
   "{\"at\": \"2026-12-26T21:27:00.212Z\", \"kind\": \"vote\", \"points\": -3, \"ref\": \"vote:post:eZbWLqPR65z1:14739\"}",
   "{\"at\": \"2026-12-26T21:27:11.822Z\", \"kind\": \"vote\", \"points\": 3, \"ref\": \"vote:post:eZbWLqPR65z1:12922\"}",
   "{\"at\": \"2026-12-26T21:29:17.741Z\", \"kind\": \"vote\", \"points\": 3, \"ref\": \"vote:post:eZbWLqPR65z1:13329\"}",
-  "{\"at\": \"2026-12-26T21:29:51.698Z\", \"kind\": \"vote\", \"points\": 3, \"ref\": \"vote:post:eZbWLqPR65z1:14073\"}"
+  "{\"at\": \"2026-12-26T21:29:51.698Z\", \"kind\": \"vote\", \"points\": 3, \"ref\": \"vote:post:eZbWLqPR65z1:14073\"}",
+  "{\"at\": \"2026-12-26T22:00:05.685Z\", \"kind\": \"reply\", \"points\": 1, \"ref\": \"reply:ZUaYiPvSqwIM:14230\"}",
+  "{\"at\": \"2026-12-26T22:01:23.375Z\", \"kind\": \"reply\", \"points\": 1, \"ref\": \"reply:ZUaYiPvSqwIM:12217\"}",
+  "{\"at\": \"2026-12-26T22:01:46.918Z\", \"kind\": \"reply\", \"points\": 1, \"ref\": \"reply:ZUaYiPvSqwIM:12200\"}",
+  "{\"at\": \"2026-12-26T22:02:22.181Z\", \"kind\": \"vote\", \"points\": 3, \"ref\": \"vote:post:ZUaYiPvSqwIM:13329\"}",
+  "{\"at\": \"2026-12-26T23:04:39.440Z\", \"kind\": \"vote\", \"points\": 3, \"ref\": \"vote:post:EvjJ1Wx0petm:13329\"}",
+  "{\"at\": \"2026-12-26T23:38:07.621Z\", \"kind\": \"vote\", \"points\": 3, \"ref\": \"vote:post:mQ-8mnSkSB9a:4028\"}",
+  "{\"at\": \"2026-12-26T23:40:20.899Z\", \"kind\": \"reply\", \"points\": 1, \"ref\": \"reply:mQ-8mnSkSB9a:328\"}"
  ],
  "seen_posts": [
   "ochxsvXJIgqC",
